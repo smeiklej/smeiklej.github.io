@@ -52,12 +52,34 @@ h4{
     padding-left:10px;
 }
 
+summary {
+    list-style: none; 
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-top: 1.5rem;
+    color: #EA4D6A;
+    font-weight: bold;
+    border-bottom-style:dotted; 
+    border-color:#65686C;
+    border-width:2px; 
+    padding-left:10px;
+}
+summary:hover {text-decoration: underline;}
+
+details {
+    margin-bottom: 1rem;
+}
+
 p { 
     text-align:justify; 
     padding:0px 25px;}
 
 li {
     padding:3px;
+}
+
+ul {
+    margin-top: 0;
 }
 
 ul.b {

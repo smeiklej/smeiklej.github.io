@@ -59,10 +59,10 @@ summary {
     margin-top: 1.5rem;
     color: #EA4D6A;
     font-weight: bold;
-    border-bottom-style:dotted; 
-    border-color:#65686C;
-    border-width:2px; 
-    padding-left:10px;
+    border-bottom-style: dotted; 
+    border-color: #65686C;
+    border-width: 2px; 
+    padding-left: 10px;
 }
 summary:hover {text-decoration: underline;}
 

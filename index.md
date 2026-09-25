@@ -22,12 +22,12 @@ Because I am not working full-time at UCL, I am not taking on any postdocs, PhD 
 
 I am fortunate to have worked with the following people in the past:
 
-- [Maria Corte-Real Santos](https://smeiklej.com/) (PhD student)
+- [Maria Corte-Real Santos](https://www.mariascrs.com/) (PhD student)
 - [George Kappos](https://georgekap.github.io/) (PhD student)
 - [Haaroon Yousaf](https://www.haaroonyousaf.com/) (PhD student)
-- [Sarah Azouvi](https://www.haaroonyousaf.com/) (PhD student)
-- [Elizabeth Crites](https://www.haaroonyousaf.com/) (postdoc)
-- [Mustafa Al-Bassam](https://www.haaroonyousaf.com/) (PhD student)
+- [Sarah Azouvi](https://sazouvi.com/) (PhD student)
+- [Elizabeth Crites](https://elizabeth-crites.github.io/) (postdoc)
+- [Mustafa Al-Bassam](https://musalbas.com/) (PhD student)
 - Kruakae Pothong (postdoc)
 - [Mary Maller](https://www.marymaller.com/) (PhD student)
 - [Sergi Delgado Segura](https://srgi.me/) (postdoc)
@@ -45,8 +45,14 @@ The list of papers below is incomplete, and my primary inclusion criteria was no
 <table>
 
 <tr>
+<td class="a">[NeurIPS]</td>
+<td class="p">[HelpBench: Assessing the Ability of LLMs to Provide Privacy, Safety, and Security Advice](https://arxiv.org/abs/2606.24819)
+    <ul class="p"><li>Sarah Meiklejohn, Sunny Consolvo, Patrick Gage Kelley, Tara Matthews, Sai Teja Peddinti, Renee Shelby, Lenin Simicich, and Kurt Thomas</li><li>Annual Conference on Neural Information Processing Systems</li></ul>
+</td></tr>
+
+<tr>
 <td class="a">[USENIX Security]</td>
-<td class="p">Certification of Machine Learning Models via Directional Sharpness
+<td class="p">[Certification of Machine Learning Models via Directional Sharpness](https://arxiv.org/abs/2606.25004)
     <ul class="p"><li>Gefei Tan, Adrià Gascón, Sarah Meiklejohn, and Mariana Raykova</li><li>USENIX Security Symposium</li></ul>
 </td></tr>
 

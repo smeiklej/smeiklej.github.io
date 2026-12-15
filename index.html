@@ -1,686 +1,439 @@
 <!DOCTYPE html>
+<!--
+   +----------------------------------------------------+
+   | [spring]                                  [summer] |
+   |                                                    |
+   |                Sarah Meiklejohn  ✿                 |
+   |                                                    |
+   |           +----------------------------+           |
+   |           | v Bio                      |           |
+   |           +----------------------------+           |
+   |           | v Research                 |           |
+   |           +----------------------------+           |
+   |           | v Elsewhere                |           |
+   |           +----------------------------+           |
+   |           | v People                   |           |
+   |           +----------------------------+           |
+   |           | v Contact                  |           |
+   |           +----------------------------+           |
+   |                                                    |
+   | [winter]                                  [autumn] |
+   +----------------------------------------------------+
+
+   The four (seasons) corner squares are windows onto each season.
+
+   Web design by Elliott Cost (Bell Kiosk) https://bellkiosk.website
+-->
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.10" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="theme-color" content="#000000" />
+  <!-- The phone's top bar (around the notch) takes a different colour from the name on every load -->
+  <script>document.querySelector('meta[name="theme-color"]').content = ['#000000', '#005c8a', '#3d9970', '#8e44ad'][Math.floor(Math.random() * 4)];</script>
   <title>Sarah Meiklejohn</title>
-  <style>
-    /* Default styles provided by pandoc.
-    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-    */
-    span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: 1.5em;}
-    div.column{flex: auto;}
-    @media screen {
-    div.columns{gap: min(4vw, 1.5em);}
-    div.column{overflow-x: auto;}
-    }
-    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-    /* The extra [class] is a hack that increases specificity enough to
-       override a similar rule in reveal.js */
-    ul.task-list[class]{list-style: none;}
-    ul.task-list li input[type="checkbox"] {
-      font-size: inherit;
-      width: 0.8em;
-      margin: 0 0.8em 0.2em -1.6em;
-      vertical-align: middle;
-    }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-  </style>
-  <link rel="stylesheet" href="sarah.css" />
+  <meta name="description" content="Sarah Meiklejohn is a Professor in Cryptography and Security at University College London." />
+  <meta property="og:title" content="Sarah Meiklejohn" />
+  <meta property="og:description" content="Sarah Meiklejohn is a Professor in Cryptography and Security at University College London." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sarah Meiklejohn" />
+  <meta property="og:url" content="https://smeiklej.com" />
+  <meta property="og:image" content="https://smeiklej.com/images/meta/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="smeiklej.com spelled out in coloured letters in a grid between photos of the four seasons" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sarah Meiklejohn" />
+  <meta name="twitter:description" content="Sarah Meiklejohn is a Professor in Cryptography and Security at University College London." />
+  <meta name="twitter:image" content="https://smeiklej.com/images/meta/social.jpg" />
+  <meta name="twitter:image:alt" content="smeiklej.com spelled out in coloured letters in a grid between photos of the four seasons" />
+  <link rel="icon" type="image/png" href="images/meta/favicon.png" />
+  <link rel="apple-touch-icon" href="images/meta/apple-touch-icon.png" />
+  <link rel="stylesheet" href="sarah.css?v=612a26f3" />
+  <script src="sarah.js?v=b6a15361" defer></script>
 </head>
 <body>
-<header id="title-block-header">
-<h1 class="title">Sarah Meiklejohn</h1>
-</header>
-<h2 id="bio">Bio</h2>
-<p>I’ve really enjoyed working as an academic thus far, and as of
-November 2025 I’m taking a break and spending the majority of my time
-exploring other things. I may share some of the fruits of this
-exploration here at some point, but in the meantime if you’re curious
-about what I’m up to (or have an incredible opportunity to offer me, or
-just want to say hi) please do email me.</p>
-<p>Prior to my resignation, I was a Staff Research Scientist at Google
-and an Associate Director of the <a
-href="http://www.initc3.org/">Initiative for Cryptocurrencies and
-Contracts (IC3)</a>, where I am still a faculty member. I am also still
-a Professor in Cryptography and Security at University College London
-(UCL), where I am affiliated with the <a
-href="http://sec.cs.ucl.ac.uk/">Information Security Group</a> in the <a
-href="http://www.cs.ucl.ac.uk">Computer Science</a> department.</p>
-<p>Many of the highlights of my career have involved co-organizing
-workshops and chairing conferences; speaking at summer schools and
-conferences (like giving an <a
-href="files/eurocrypt21invited-slides.pdf">invited talk</a> at <a
-href="https://eurocrypt.iacr.org/2021/">Eurocrypt</a>); teaching (like
-an <a href="https://github.com/smeiklej/comp0141_slides">undergraduate
-computer security module</a>); and of course working with my wonderful
-collaborators and research group (more on them below).</p>
-<h2 id="contact">Contact</h2>
-<p>s.meiklejohn [at] ucl [dot] ac [dot] uk</p>
-<p>Department of Computer Science<br />
-University College London<br />
-Gower Street<br />
-London WC1E 6BT</p>
-<h2 id="supervision">Supervision</h2>
-<p>Because I am not working full-time at UCL, I am not taking on any
-postdocs, PhD students, or interns for now. This means that if you email
-me asking for such a position I will not respond. Thanks for
-understanding!</p>
-<p>I am fortunate to have worked with the following people in the
-past:</p>
-<ul>
-<li><a href="https://www.mariascrs.com/">Maria Corte-Real Santos</a>
-(PhD student)</li>
-<li><a href="https://georgekap.github.io/">George Kappos</a> (PhD
-student)</li>
-<li><a href="https://www.haaroonyousaf.com/">Haaroon Yousaf</a> (PhD
-student)</li>
-<li><a href="https://sazouvi.com/">Sarah Azouvi</a> (PhD student)</li>
-<li><a href="https://elizabeth-crites.github.io/">Elizabeth Crites</a>
-(postdoc)</li>
-<li><a href="https://musalbas.com/">Mustafa Al-Bassam</a> (PhD
-student)</li>
-<li>Kruakae Pothong (postdoc)</li>
-<li><a href="https://www.marymaller.com/">Mary Maller</a> (PhD
-student)</li>
-<li><a href="https://srgi.me/">Sergi Delgado Segura</a> (postdoc)</li>
-<li>Shehar Bano (postdoc)</li>
-<li><a href="https://stonecoldpat.github.io/">Patrick McCorry</a>
-(postdoc)</li>
-</ul>
-<h2 id="publications">Publications</h2>
-<p>(Click year to show/hide)</p>
-<p>The list of papers below is incomplete, and my primary inclusion
-criteria was nostalgia (and recency) rather than perceived impact or
-importance. You can find a complete list on my <a
-href="https://scholar.google.com/citations?user=GzV9aJkAAAAJ">Google
-Scholar page</a>. Also, if you want the slides for a specific paper—even
-one that isn’t listed here or is from the distant past—please just email
-me (I am excluding them from my website in the interest of keeping it
-small but still have them all!).</p>
-<details>
-<summary>
-2026
-</summary>
-<table>
-<tr>
-<td class="a">
-[NeurIPS]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2606.24819">HelpBench: Assessing the
-Ability of LLMs to Provide Privacy, Safety, and Security Advice</a>
-<ul class="p">
-<li>
-Sarah Meiklejohn, Sunny Consolvo, Patrick Gage Kelley, Tara Matthews,
-Sai Teja Peddinti, Renee Shelby, Lenin Simicich, and Kurt Thomas
-</li>
-<li>
-Annual Conference on Neural Information Processing Systems
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2606.25004">Certification of Machine
-Learning Models via Directional Sharpness</a>
-<ul class="p">
-<li>
-Gefei Tan, Adrià Gascón, Sarah Meiklejohn, and Mariana Raykova
-</li>
-<li>
-USENIX Security Symposium
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[Oakland]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2025/2113">Single-Server Private
-Outsourcing of zk-SNARKs</a>
-<ul class="p">
-<li>
-Kasra Abbaszadeh, Hossein Hafezi, Jonathan Katz, and Sarah Meiklejohn
-</li>
-<li>
-IEEE Symposium on Security and Privacy
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[CHI]
-</td>
-<td class="p">
-<a href="https://dl.acm.org/doi/full/10.1145/3772318.3790556">“It didn’t
-feel right but I needed a job so desperately”: Understanding People’s
-Emotions and Help Needs During Scams</a>
-<ul class="p">
-<li>
-Jake Chanenson, Tara Matthews, Sunny Consolvo, Patrick Gage Kelley,
-Jessica McClearn, Sarah Meiklejohn, Abhishek Roy, Renee Shelby, Kurt
-Thomas, and Amelia Hassoun
-</li>
-<li>
-The CHI Conference on Human Factors in Computing Systems
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[NDSS]
-</td>
-<td class="p">
-<a
-href="https://www.ndss-symposium.org/wp-content/uploads/2026-f1465-paper.pdf">SoK:
-Cryptographic Authenticated Dictionaries</a>
-<ul class="p">
-<li>
-Harjasleen Malvai, Francesca Falzon, Andrew Zitek-Estrada, Sarah
-Meiklejohn, and Joseph Bonneau
-</li>
-<li>
-Network and Distributed System Security Symposium
-</li>
-</ul>
-</td>
-</tr>
-</table>
-</details>
-<details>
-<summary>
-2025
-</summary>
-<table>
-<tr>
-<td class="a">
-[NeurIPS]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2506.12241">Privacy Reasoning in
-Ambiguous Contexts</a>
-<ul class="p">
-<li>
-Ren Yi, Octavian Suciu, Adrià Gascón, Sarah Meiklejohn, Eugene
-Bagdasarian, and Marco Gruteser
-</li>
-<li>
-Annual Conference on Neural Information Processing Systems
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[CCS]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2025/053">Founding Zero-Knowledge
-Proofs of Training on Optimum Vicinity</a>
-<ul class="p">
-<li>
-Gefei Tan, Adrià Gascón, Sarah Meiklejohn, Mariana Raykova, Xiao Wang,
-and Ning Luo
-</li>
-<li>
-ACM Conference on Computer and Communications Security
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[ICML]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2505.22778">Machine Learning Models Have
-a Supply Chain Problem</a>
-<ul class="p">
-<li>
-Sarah Meiklejohn, Hayden Blauzvern, Mihai Maruseac, Spencer Schrock,
-Laurent Simon, and Ilia Shumailov
-</li>
-<li>
-International Conference on Machine Learning
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[Oakland]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2406.12800">Supporting Human Raters with
-the Detection of Harmful Content Using Large Language Models</a>
-<ul class="p">
-<li>
-Kurt Thomas, Patrick Gage Kelley, David Tao, Sarah Meiklejohn, Owen
-Vallis, Shunwen Tan, Blaž Bratanič, Felipe Tiengo Ferreira, Vijay Kumar
-Eranti, and Elie Bursztein
-</li>
-<li>
-IEEE Symposium on Security and Privacy
-</li>
-</ul>
-</td>
-</tr>
-</table>
-</details>
-<details>
-<summary>
-2024
-</summary>
-<table>
-<tr>
-<td class="a">
-[IMC]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2405.09757">Give and Take: An End-to-End
-Investigation of Giveaway Scam Conversion Rates</a>
-<ul class="p">
-<li>
-Enze Liu, George Kappos, Eric Mugnier, Luca Invernizzi, Stefan Savage,
-David Tao, Kurt Thomas, Geoffrey M. Voelker, and Sarah Meiklejohn
-</li>
-<li>
-Internet Measurement Conference
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2406.12161">Understanding Help-Seeking
-and Help-Giving on Social Media for Image-Based Sexual Abuse</a>
-<ul class="p">
-<li>
-Miranda Wei, Sunny Consolvo, Patrick Gage Kelley, Tadayoshi Kohno, Tara
-Matthews, Sarah Meiklejohn, Franziska Roesner, Renee Shelby, Kurt
-Thomas, and Rebecca Umbach
-</li>
-<li>
-USENIX Security Symposium
-</li>
-</ul>
-</td>
-</tr>
-</table>
-</details>
-<details>
-<summary>
-2023
-</summary>
-<table>
-<tr>
-<td class="a">
-[Crypto]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2022/1759">Bingo: Adaptivity and
-Asynchrony in Verifiable Secret Sharing and Distributed Key
-Generation</a>
-<ul class="p">
-<li>
-Ittai Abraham, Philipp Jovanovic, Sarah Meiklejohn, Mary Maller, and
-Gilad Stern
-</li>
-<li>
-Crypto
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2022/1461">ACORN: Input Validation for
-Secure Aggregation</a>
-<ul class="p">
-<li>
-James Bell, Adrià Gascón, Tancrède Lepoint, Baiyu Li, Sarah Meiklejohn,
-Mariana Raykova, and Cathie Yun
-</li>
-<li>
-USENIX Security Symposium
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2022/949">One Server for the Price of
-Two: Simple and Fast Single-Server Private Information Retrieval</a>
-<ul class="p">
-<li>
-Alexandra Henzinger, Matthew M. Hong, Henry Corrigan-Gibbs, Sarah
-Meiklejohn, and Vinod Vaikuntanathan
-</li>
-<li>
-USENIX Security Symposium
-</li>
-<li>
-(The source code for this project can be found <a
-href="https://github.com/ahenzinger/simplepir">here</a>.)
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[FC]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2105.04380">Forsage: Anatomy of a
-Smart-Contract Pyramid Scheme</a>
-<ul class="p">
-<li>
-Tyler Kell, Haaroon Yousaf, Sarah Allen, Sarah Meiklejohn, and Ari Juels
-</li>
-<li>
-Financial Cryptography and Data Security
-</li>
-<li>
-(The blog post for this project can be found <a
-href="https://medium.com/initc3org/red-flags-for-smart-contract-pyramid-schemes-in-2021-f017022c1e5c">here</a>.)
-</li>
-</ul>
-</td>
-</tr>
-</table>
-</details>
-<details>
-<summary>
-Older
-</summary>
-<table>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/2205.13882">How to Peel a Million:
-Validating and Expanding Bitcoin Clusters</a>
-<ul class="p">
-<li>
-George Kappos, Haaroon Yousaf, Rainer Stütz, Sofia Rollet, Bernhard
-Haslhofer, and Sarah Meiklejohn
-</li>
-<li>
-USENIX Security Symposium
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[DIS]
-</td>
-<td class="p">
-<a href="files/dis21.pdf">Problematising Transparency Through LARP And
-Deliberation</a>
-<ul class="p">
-<li>
-Kruakae Pothong, Larissa Pschetz, Ruth Catlow, and Sarah Meiklejohn
-</li>
-<li>
-Designing Interactive Systems
-</li>
-<li>
-(This paper received an Honorable Mention Award!)
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[Oakland]
-</td>
-<td class="p">
-<a href="files/oakland21.pdf">SoK: Hate, Harassment, and the Changing
-Landscape of Online Abuse</a>
-<ul class="p">
-<li>
-Kurt Thomas, Devdatta Akhawe, Michael Bailey, Dan Boneh, Elie Bursztein,
-Sunny Consolvo, Nicki Dell, Zakir Durumeric, Patrick Gage Kelley, Deepak
-Kumar, Damon McCoy, Sarah Meiklejohn, Thomas Ristenpart, and Gianluca
-Stringhini
-</li>
-<li>
-IEEE Symposium on Security and Privacy
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[CCS]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2019/099">Sonic: Zero-Knowledge SNARKs
-from Linear-Size Universal and Updatable Structured Reference
-Strings</a>
-<ul class="p">
-<li>
-Mary Maller, Sean Bowe, Markulf Kohlweiss, and Sarah Meiklejohn
-</li>
-<li>
-ACM Conference on Computer and Communications Security
-</li>
-<li>
-(The source code for this project can be found <a
-href="https://github.com/ebfull/sonic">here</a>, and the blog post <a
-href="https://www.benthamsgaze.org/2019/02/07/introducing-sonic-a-practical-zk-snark-with-a-nearly-trustless-setup/">here</a>.)
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[FC]
-</td>
-<td class="p">
-<a href="files/fc19full.pdf">Why is a Ravencoin Like a TokenDesk? An
-Exploration of Code Diversity in the Cryptocurrency Landscape</a> (<a
-href="files/fc19short.pdf">short version</a>)
-<ul class="p">
-<li>
-Pierre Reibel, Haaroon Yousaf, and Sarah Meiklejohn
-</li>
-<li>
-Financial Cryptography and Data Security
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="https://arxiv.org/abs/1805.03180">An Empirical Analysis of
-Anonymity in Zcash</a>
-<ul class="p">
-<li>
-George Kappos, Haaroon Yousaf, Mary Maller, and Sarah Meiklejohn
-</li>
-<li>
-USENIX Security Symposium
-</li>
-<li>
-(The source code for this project can be found <a
-href="https://github.com/manganese/zcash-empirical-analysis">here</a>,
-and the blog post <a
-href="https://www.benthamsgaze.org/2018/05/09/the-pools-run-dry-analyzing-anonymity-in-zcash/">here</a>.)
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[CCS]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2016/915">Transparency Overlays and
-Applications</a>
-<ul class="p">
-<li>
-Melissa Chase and Sarah Meiklejohn
-</li>
-<li>
-ACM Conference on Computer and Communications Security
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[Eurocrypt]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2014/570">Déjà Q: Using Dual Systems to
-Revisit q-Type Assumptions</a>
-<ul class="p">
-<li>
-Melissa Chase and Sarah Meiklejohn
-</li>
-<li>
-Eurocrypt
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[IMC]
-</td>
-<td class="p">
-<a href="files/imc13.pdf">A Fistful of Bitcoins: Characterizing Payments
-Among Men with No Names</a>
-<ul class="p">
-<li>
-Sarah Meiklejohn, Marjori Pomarole, Grant Jordan, Kirill Levchenko,
-Damon McCoy, Geoffrey M. Voelker, and Stefan Savage
-</li>
-<li>
-Internet Measurement Conference
-</li>
-<li>
-(This work won a Test of Time Award at IMC 2024. It was also featured in
-Andy Greenberg’s fantastic book, <a
-href="https://www.penguinrandomhouse.com/books/690603/tracers-in-the-dark-by-andy-greenberg">Tracers
-in the Dark</a>; an excerpt of the book appeared in <a
-href="https://www.wired.com/story/27-year-old-codebreaker-busted-myth-bitcoins-anonymity/">Wired</a>.
-Thanks!)
-</li>
-<li>
-(Back when this research first came out, it was featured in <a
-href="http://dealbook.nytimes.com/2013/12/05/in-the-murky-world-of-bitcoin-fraud-is-quicker-than-the-law/">The
-New York Times</a>, <a
-href="http://www.forbes.com/sites/andygreenberg/2013/09/05/follow-the-bitcoins-how-we-got-busted-buying-drugs-on-silk-roads-black-market/">Forbes</a>,
-<a
-href="http://krebsonsecurity.com/2013/07/mail-from-the-velvet-cybercrime-underground/">Krebs
-on Security</a>, <a
-href="http://www.washingtonpost.com/blogs/the-switch/wp/2013/11/23/heres-who-probably-did-that-massive-150000000-bitcoin-transaction/">The
-Washington Post</a>, and more.)
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[DATE]
-</td>
-<td class="p">
-<a href="files/date13.pdf">A Practical Testing Framework for Isolating
-Hardware Timing Channels</a>
-<ul class="p">
-<li>
-Jason Oberg, Sarah Meiklejohn, Timothy Sherwood, and Ryan Kastner
-</li>
-<li>
-Design, Automation, and Test in Europe
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[Eurocrypt]
-</td>
-<td class="p">
-<a href="https://eprint.iacr.org/2012/012">Malleable Proof Systems and
-Applications</a>
-<ul class="p">
-<li>
-Melissa Chase, Markulf Kohlweiss, Anna Lysyanskaya, and Sarah Meiklejohn
-</li>
-<li>
-Eurocrypt
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[WOOT]
-</td>
-<td class="p">
-<a href="files/woot11.pdf">Heat of the Moment: Characterizing the
-Efficacy of Thermal Camera-Based Attacks</a>
-<ul class="p">
-<li>
-Keaton Mowery, Sarah Meiklejohn, and Stefan Savage
-</li>
-<li>
-USENIX Workshop on Offensive Technologies
-</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td class="a">
-[USENIX Security]
-</td>
-<td class="p">
-<a href="files/usenix10.pdf">ZKPDL: A Language-Based System for
-Efficient Zero-Knowledge Proofs and Electronic Cash</a>
-<ul class="p">
-<li>
-Sarah Meiklejohn, C. Chris Erway, Alptekin Küpçü, Theodora Hinkle, and
-Anna Lysyanskaya
-</li>
-<li>
-USENIX Security Symposium
-</li>
-<li>
-(The source code for this project can be found <a
-href="http://www.github.com/brownie/cashlib">here</a>, and the project
-homepage <a href="http://cs.brown.edu/research/brownie">here</a>.)
-</li>
-</ul>
-</td>
-</tr>
-</table>
-</details>
+  <input type="checkbox" id="bg-spring" class="bg-toggle" aria-label="Spring as the page background" />
+  <label for="bg-spring" class="bg-square" title="Spring"></label>
+  <input type="checkbox" id="bg-winter" class="bg-toggle" aria-label="Winter as the page background" />
+  <label for="bg-winter" class="bg-square" title="Winter"></label>
+  <input type="checkbox" id="bg-autumn" class="bg-toggle" aria-label="Autumn as the page background" />
+  <label for="bg-autumn" class="bg-square" title="Autumn"></label>
+  <input type="checkbox" id="bg-summer" class="bg-toggle" aria-label="Summer as the page background" />
+  <label for="bg-summer" class="bg-square" title="Summer"></label>
+  <header id="title-block-header">
+    <h1 class="title">S<span class="title-a">a</span>r<span class="title-a">a</span><span class="title-h">h</span> M<span class="title-e">e</span>ikl<span class="title-e">e</span>jo<span class="title-h">h</span>n</h1>
+    <svg class="title-plant" viewBox="0 0 610 326" fill="none" aria-hidden="true">
+      <path d="M60.074 240.21L59.234 239.09L57.375 234.48L57.481 234.18L56.843 233.45L55.649 230.01L55.109 229.26L54.867 227.92L54.306 227.28L53.7401 224.8L52.143 221.01L51.664 220.55L51.622 219.6L51.285 219.22L51.472 218.02L51.113 217.43L51.478 217.11L50.608 216.28L49.604 213.98L46.737 206.4L46.184 203.96L44.765 202.91L44.821 202.48L42.64 197.93L40.382 194.18L38.775 190.61L36.308 187.35L35.746 187.07L35.811 186.47L33.998 183.9L32.659 182.21L31.52 181.37L28.325 176.76L27.494 176.45L24.259 173.74L22.277 172.87L20.4041 172.49L18.5031 171.09L16.577 170.44L13.797 170.4L11.134 169.88L10.771 170.18L8.54602 170.34L8.14001 170.72L7.53503 170.53L5.60004 171.58L5.67303 171.9L5.237 171.97L5.44104 172.07L5.10699 173.07L4.45502 173.69L4.685 174.02L3.71002 175.22L3.91101 175.98L3.63904 176.33L3.92603 176.6L2.51703 178.47L2.50702 180.6L1.75702 182.18L2.02002 183.89L2.54205 184.2L1.927 184.96L1 190.77L1.18903 193.54L1.453 193.97L1.27502 195.83L1.56104 197.98L1.93402 198.38L1.73303 201.12L2.01801 202.35L1.74005 202.87L2.79602 209.19L2.84003 211.67L4.461 215.3L4.474 216.48L5.18701 217.08L4.81403 217.86L5.17303 218.31L5.203 221.03L6.06604 225.59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M19.9861 181.52L18.2101 180.59L16.9471 181.3L16.3491 182.35L16.3652 183L15.7191 184.1L15.8831 184.79L13.8182 189.92L13.4512 190.09L13.6531 190.67L13.2672 191.88L13.2021 194.6L14.3641 207.86L14.8652 209.38L14.6841 211.11L15.1732 212L14.9252 213.07L15.3231 214.11L15.3331 216.79L16.0751 218.83L17.7391 226.16L18.9122 232.92L19.2151 236.56L19.6022 238.61L20.0751 239.46L21.7241 250.48L22.9131 253.08L22.7672 253.73L23.0511 254.35L22.8112 254.4L24.3351 256.85L24.1821 257.78L24.4052 257.28L23.9691 256.49H23.6431L23.9131 256.09L23.4971 253.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M113.733 271.55L111.786 270.94L110.533 269.37L109.063 264.74L108.073 259.67L105.11 252.6L102.683 242.07L102.533 239.23L101.992 238.07L102.258 236.01L101.974 234.85L100.833 215.85L100.987 213.73L101.503 212.83L101.088 211.2L101.364 210.34L101.117 208.72L101.335 207.86L100.924 205.09L102.396 192.84L103.306 188.26L104.58 183.89L105.152 178.51L106.711 173.88L107.878 169.02L108.509 167.85L108.447 167.24L109.256 166.28L110.839 162.66L111.303 162.19L111.674 160.7L113.545 156.98L118.209 150.78L118.028 150.47L119.722 149.06L119.606 148.69L121.768 148.13L123.328 147.03L124.175 146.86L123.511 146.79L123.3 147.07L123.497 147.17L123.107 146.95L122.321 147.56L122.437 147.26L122.618 147.44L122.109 147.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M120.43 152.69L119.927 153.81L119.641 153.75L120.231 153.32L120.014 153.05H120.252L119.943 153.09L120.217 152.97L119.998 152.91L120.17 152.4L122.162 148.75L125.326 144.41L127.758 140.29L128.223 138.85L129.497 137.47L132.238 133.01L134.697 130.07L137.005 128.2L137.846 126.82L138.353 126.57L138.137 127.52L135.604 130.85L134.354 131.96L130.678 137.59L125.462 143.59L122.596 147.4L116.187 154.35L113.45 158.12L113.797 158L113.756 157.11L117.612 151.51L123.803 143.31L128.39 137.72L133.364 132.69L135.454 129.94L135.991 129.81L135.886 130.49L132.968 132.26L119.058 144.69L116.2 147.79L119.396 144.21L124.902 136.71L129.609 128.31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M146.081 132.95L144.871 132.84L145.224 133.01L144.502 133.44L143.139 133.53L143.46 133.85L142.795 133.5L143.191 133.7L142.884 133.52L147.592 131.62L151.466 131.74L166.486 134.58L166.959 134.73L166.69 134.83L166.211 134.38L156.895 132.19L154.572 131.94L150.546 132.24L158.766 132.16L163.616 132.48L171.142 133.97L177.218 136.05L178.082 136.17L178.124 135.95L177.916 136.19L170.239 135.32L165.369 134.5L162.132 133.55L167.26 135.29L175.94 137.22L177.23 137.69L178.846 138.77H178.525L178.261 138.32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M179.363 143.93L179.879 143.64L178.395 143.81L177.441 144.3L178.419 144.27L178.253 144.48L179.911 146.73L181.016 148.77L181.487 151.04L181.842 150.42L181.462 150L181.425 148.77L180.272 145.33L178.141 141.16L178.891 142.82L179.461 143.14L179.377 143.67L181.088 147.55L181.137 148.68L181.538 149.08L182.124 151.15L182.908 150.97L182.424 150.42L182.493 148.62L181.943 147.16L182.105 146.62L181.543 146.2L182.186 149.61L183.177 153.22L184.577 156.11L185.135 156.05L185.227 155.31L184.677 154.53L184.812 154.02L183.965 150.52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M134.904 173.5L134.036 174.24L134.199 173.75L141.571 171.24L144.078 170.96L146.031 171.14L154.249 173.54L159.66 176.27L153.251 174.53L147.763 171.79L154.849 172.93L157.932 174.15L162.882 177.69L165.92 180.58L168.939 182.28L167.176 180.58L166.999 180.06L165.119 178.68L160.749 174.17L160.03 173.8L161.494 176.27L163.141 177.85L167.211 183.41L172.574 189.6L173.823 190.36L174.059 190.07L173.932 189.37L167.675 179.37L166.144 177.52L165.297 176.94L165.12 177.3L166.1 178.99L166.343 180.23L167.561 182.84L169.265 185.51L169.805 185.89H169.515L170.099 185.51L170.292 184.67L170.923 185.02L171.386 184.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M178.642 194.85L178.048 195.14L176.852 195.03L175.922 193.77L175.56 192.21L175.589 191.81L176.208 192.95L176.121 193.6L176.558 194.11L176.655 195.25L178.33 199.84L178.448 200.96L180.017 203.69L180.969 204.29L181.409 203.43L181.434 201.36L180.507 196.82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M180.964 197.84L182.89 206.18L182.815 204.73L183.123 204.5L180.755 198.17L178.77 194.98L178.173 194.62L178.097 194.88L178.709 197.59L178.596 198.6L179.723 201.5L180.006 203.07L182.393 208.55L181.815 204.99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M144.715 194.77L144.158 194.79L143.286 195.64L143.576 196.37L145.569 196.4L146.684 195.8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M156.768 285.16L156.668 275.87L155.801 275.44L154.768 274.34L154.876 274.14L153.021 273.92L153.276 274.03L152.123 274.76L149.446 278.96L148.292 281.38L145.207 291.22L144.237 292.34L143.73 292.48L143.33 291.87L143.342 289.27L145.101 282.97L148.293 275.4L150.001 272.36L150.446 272.4L149.735 273.74L148.883 274.34L147.938 275.64L145.027 281.61L143.319 287.6L143.552 286.69L144.016 286.67L146.127 285.06L147.299 282.15L147.183 281.52L148.092 279.83L147.993 280.75L146.651 283.23L146.029 285.5L145.48 293.2L145.651 296.96L146.473 296.32L147.492 290.25L147.944 289.66L147.907 290.78L147.366 291.6L147.337 294.04L148.119 299.31L148.631 299.66L149.798 299.5L151.357 298.84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M151.232 297.48L151.138 299.75L152.449 303.27L154.709 305.48L155.797 305.41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M155.964 302.32L156.738 306.31L157.359 305.98L157.933 303.47" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M161.946 280.38L162.004 281.07L161.724 281.34L162.804 282.3L164.641 285.2L168.404 292.67L169.823 294.21L170.525 294.4L171.46 294.08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M164.089 274.4L163.706 273.62L163.325 273.71L163.979 274.38L164.934 276.85L170.752 286.68L173.724 292.72L175.11 294.37L176.75 295.19L178.62 295.63L180.158 295.17L178.624 294.67L176.757 293.44L175.335 291.51L174.371 289.12L173.906 286.68L173.523 286.32L174.058 285.39L174.715 285.64L175.27 288.01L181.961 300.49L184.102 306.72L184.173 308.87L183.931 309.42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M183.298 317.23L180.239 316.77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M178.91 314.98L178.97 315.7L178.864 315.99L178.614 315.89L178.447 313.55L178.529 312.75L178.743 312.93L178.588 321.85L178.873 320.52L179.765 319.93L180.387 308.3L181.459 303.7L182.131 304.18L182.626 308.19L182.277 316.46L183.324 314.59L184.08 311.43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M194.445 306.58L192.929 307.05L190.867 307.08L187.36 305.91L187.947 306.17L187.657 304.71L188.146 302.67L192.396 292.11L192.959 289.15L192.77 288.33L193.141 287.56L192.75 287.55L192.883 287.8L191.475 291.24L190.712 294.64L188.533 299.76L190.814 297.08L192.702 292.92L194.614 289.97L196.39 288.15L198.221 286.96L198.268 286.63L198.709 286.99L198.649 289.4L197.589 292.47L200.563 290.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M203.642 292.26L203.598 298.04L203.088 302.68L203.814 306.62L204.255 306.89L204.657 305.97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M203.909 298.77L203.872 298.22L203.617 298.54L203.008 304.42L202.081 309.16L201.817 309.34L201.813 308.74L202.126 308.85L202.982 307.81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M204.802 306.24L204.64 306.86L199.976 312.9L198.314 314.06L197.293 314.19L197.375 314.62L198.535 315.16L199.075 315L199.641 314.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M205.338 317.59L203.34 324.5L203.642 322.52L203.978 323.14L205.041 323.24L207.411 319.99L209.525 315.98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M210.338 312.47L210.274 317.09L210.11 318.09L209.757 318.28L210.59 318.64L211.47 318.28L213.39 315.65L218.8 306.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-h" d="M218.836 306.02L219.369 306.24L219.383 306.84L217.466 312.77L217.824 312.45L217.797 311.94L220.211 311.44L220.324 309.82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M245.158 287.31L244.804 287.9L245.182 287.76L244.971 285.07L244.348 282.42L241.744 277.26L240.638 275.9L239.805 273.58L238.697 272.39L237.686 269.58L236.25 267.16L235.926 265.66L234.382 262L232.792 259.09L230.255 256.72L226.554 254.97L226.146 254.47L222.792 253.49L218.087 251.28L215.043 251.4L215.136 250.99L214.725 250.61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M232.48 262.01L231.288 261.68L228.861 259.16L225.746 257.13L221.904 254.07L218.718 253.22L216.559 253.28L214.267 253.81L206.655 256.51L202.953 258.24L198.538 259.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M231.498 221.4L230.333 222.78L229.89 222.97L229.533 222.74L230.166 222.49L229.925 221.72L230.312 219.44L232.674 210.16L233.638 208.51L233.673 207.9L235.186 205.8L235.752 203.67L238.105 199.14L238.967 198.04L239.173 197.11L239.97 196.27L240.314 194.96L240.908 193.99L241.515 193.7L241.188 193.64L243.272 192.85L246.158 190.35L247.536 189.76L248.439 189.73L250.796 190.41L255.09 193.89L256.821 195.9L259.626 202.18L269.517 217.88L272.743 224.82L275.757 234.97L277.83 240.81L279.618 249.05L279.558 250.61L281.19 255.83L281.114 256.66L283.663 261.8L285.588 269.33L288.481 277.24L289.214 278.35L289.57 280.63L291.123 285.26L291.821 288.75L292.859 290.67L291.573 287.4L291.214 285.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M259.836 214.28L257.309 212.15L256.381 211.89L257.903 212.55L263.128 217.52L266.542 221.87L271.213 229.17L273.984 235.35L276.469 242.46L278.761 250.8L280.674 255.18L281.25 257.41L284.643 264.27L287.487 268.69L288.7 269.91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M269.354 205.78L268.053 206.58L267.279 206.39L266.737 205.68L266.623 204.15L266.305 203.8L266.393 202.63L266.07 202.15L266.402 201.25L266.92 200.99L267.365 201.15L267.063 201.28L266.993 201.99L268.935 203.27L271.683 206.15L275.759 213.45L279.313 221.21L282.793 229.94L285.793 238.81L289.246 251.6L292.802 270.53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M291.407 248.82L289.617 248.81L288.936 248.36L287.966 246.64L285.503 232.23L284.709 225.07L284.253 216.69L284.799 199.29L285.94 186.17L286.507 183.42L286.537 180.96L287.239 178.02L287.724 177.27L289.353 177.6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M295.439 249.27L292.286 249.18L291.684 248.89L290.879 246.02L290.21 240.89L290.967 228.07L291.474 226.57L291.669 222.28L292.35 217.76L293.642 213.85L296.571 207.32L297.8 203.95L298.661 199.86L300.079 196.6L303.485 192.25L304.706 191.6L305.694 192.41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M296.675 237.62L295.811 237.74L295.257 236.8L295.001 233.97L295.444 230.63L297.584 224.95L298.831 220.09L300.416 216.71L303.976 212.13L309.067 208.87L314.145 203.96L315.392 203.55L316.631 203.73L318.011 204.43L318.824 205.37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M308.483 214.71L305.796 215.07L306.215 214.03L306.998 213.29L308.059 212.87L310.36 212.4L314.963 212.72L316.08 213.51L317.921 215.66L322.213 222.76L323.69 224.59L328.481 228.85L328.974 229.05L329.19 228.84L328.774 228.66L328.008 226.78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M326.229 217.15L328.043 217.56L327.831 217.49L327.986 218.07L328.591 219.13L330.321 221.49L332.474 225.03L333.552 227.65L334.444 228.7L338.627 238.19L338.515 240.99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M339.798 239.34L337.971 245.51L337.747 248.03L338.102 250L338.721 250.83L339.93 251.6L342.747 252.08L344.555 252.93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M387.733 247.16L382.786 247.42L381.652 248.3L382.479 248.63L383.272 248.01L382.699 247.84L381.992 245.56L381.53 241.14L382.769 227.13L382.573 218.49L382.243 216.14L381.54 215.04L381.417 213.48L380.44 211.91L380.275 210.9L377.589 205.46L374.716 202.25L370.923 199.36L367.773 195.9L367.355 194.9L365.427 193.08L363.334 190.38L362.283 189.62L361.379 188.27L359.512 187.3L354.434 186.79L353.522 186.25L354.121 187.58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M369.083 199.13L367.86 195.7L367.219 194.79L365.434 193.33L363.663 192.59L361.389 192.38L358.465 193.25L357.101 193.99L355.003 196.04L354.257 199.19L355.164 207.32L356.005 210.39L355.958 211.76L356.957 214.29L358.153 215.68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M365.935 213.71L365.128 217.24L364.784 220.85L364.534 227.42L364.772 228.76L363.838 237.72L363.908 238.79L364.132 238.77L363.931 238.41L364.883 237.56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M314.531 176.62L314.575 179.44L314.342 179.49L314.57 179.35L314.316 179.14L314.357 178.34L314.011 178.4L314.278 179.31L313.868 179.49L313.554 180.48L313.699 181.44L313.124 181.25L312.638 180.67L312.892 180.42L312.227 179.93L311.242 176.8L311.084 174.05L311.428 173.32L310.963 171.67L311.124 170.92L310.613 168.44L310.479 165.43L310.106 164.36L310.292 162.27L309.869 161.42L310.416 157.68L309.777 153.15L310.017 149.64L309.639 144.01L310.035 142.61L309.615 141.66L309.106 136.83L308.781 136.31L309.154 128.58L308.954 125.65L309.254 123.35L308.814 119.62L309.011 118.97L308.223 114.27L308.018 110.71L307.823 109.86L307.303 109.37L307.489 108.5L307.101 108.01L307.243 106.99L306.834 106.05L306.848 99.92L306.458 96.91L306.045 96.29L306.487 96.09L305.827 95.29L305.262 91.68L305.572 89.4999L305.036 87.32L305.095 84.83L305.401 84.47L304.654 79.9999L304.644 77.27L304.137 73.9999L304.306 73.21L303.813 70.67L302.881 68.77L302.919 67.2401L301.911 64.65L301.747 63.27L300.232 61.4999L300.456 61.15L299.715 60.9901L299.536 61.31L299.694 61.55L299.217 61.98L298.496 64.34L298.148 64.67L298.14 65.6201" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M294.353 63.72L294.146 64.2499L293.568 64.3701L292.732 63.68L291.569 61.52L289.726 59.4901L289.663 58.71L289.183 58.35L289.198 57.77L288.522 56.86L286.688 57.6L283.534 60.96L283.868 60.69L284.315 60.94L284.668 60.61L285.163 56.58L285.51 56.16L285.103 54.61L284.438 53.52L280.978 50.52L279.602 49.6201L278.627 49.42L279.266 49.78L279.669 49.66L286.952 56.19L288.922 57.4L291.149 58.27L291.813 58.89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M288.386 46.79L285.28 46.4L282.961 45.4901L281.781 44.48L279.605 40.29L278.252 35.3L278.051 33.53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M296.449 54.93L294.61 53.4999L292.211 50.61L289.569 46.4999L286.777 36.04L286.157 35.07L284.271 34.0099L284.437 33.42L285.38 33.43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M295.514 47.2401L295.295 47.4901L295.435 47.15L294.422 44.29L291.434 37.89L289.888 32.93L289.561 29.47L289.741 26.96L290.019 26.47L290.621 26.57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M301.049 51.69L298.907 50.61L298.376 48.08L297.543 39.43L297.514 32.7599L297.861 28.77L297.654 29.78L297.192 29.7L297.106 29.23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M302.811 51.17L301.68 49.45L301.256 46.79L301.315 43.8L302.283 39.66L303.252 37.03L303.808 36.68L303.968 37.6299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M303.397 51.3701L303.746 48.82L303.475 47.1L303.835 46.52L304.228 42.98L305.47 36.81L307.828 32.43L308.14 31.06L308.642 30.39L308.878 28.85L309.645 28.2499" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M307.835 49.7L307.29 49.7499L307.109 49.2499L307.768 45.2401L311.228 33.27L314.663 24.5099L316.798 21.86L317.207 22.07" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M312.835 56.96L312.276 56.17L313.275 48.0099L316.105 40.27L318.863 34.5099L320.794 31.85L320.813 30.7499" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M313.281 59.3L311.721 60.7401L312.272 59.93L317.704 45.43L320.43 39.7499L323.365 34.64L325.954 30.96L326.711 29.0099" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M316.245 55.96L313.207 58.59L312.946 58.44L317.212 54.83L324.175 43.08L326.9 39.79L328.305 38.94L327.131 40.83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M321.049 48.46L315.977 54.31L313.442 56.41L312.448 56.7599L312.618 56.29L313.776 55.27L314.176 55.41L315.029 55.0099L316.396 53.73L318.351 51.2401L324.687 41.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M316.698 51.22L313.652 53.82L310.597 57.2499L311.488 56.36L314.465 56.08L316.735 54.71L318.543 53.14L320.999 50.15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M319.531 54.4L313.43 57.93L317.287 55.42L321.152 50.8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M320.245 58.0099L318.497 59.05L317.984 58.9999L320.935 56.65L323.163 54.11L323.692 52.85L326.457 49.7599" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-a" d="M320.939 61.11L318.636 62.35L319.795 61.7L323.508 57.7L328.557 51.3701L328.474 50.9L328.907 50.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M387.118 25.59L386.331 25.02L385.836 22.82L386.037 22.22L385.837 21.9901L386.497 21.06L385.792 20.61L384.537 20.78L382.866 21.65L381.308 22.94L380.295 24.7401L379.332 27.77L378.637 31.42L378.391 36.33L380.461 39.19L381.204 39.48L380.974 39.98L381.826 42.61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M382.565 43.29L381.948 43.35L382.534 43.58L382.819 44.1L382.365 44.9999L382.546 46.6299L383.206 47.44L382.877 47.57L383.224 48.66L383.692 49.0099L383.458 49.05L384.727 50.0099" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M386.136 48.96L384.549 51.9L384.397 53.07L384.894 54.84L385.307 54.91L385.969 56.5099" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M386.493 57.61L386.021 60.47L385.495 60.8701L385.765 61.03L385.724 61.8701L385.028 62.46L385.642 62.53L385.451 62.73L385.815 62.91L386.215 64.08L387.037 64.44L388.099 64.3799L391.361 62.46L391.131 62.6299L391.359 62.79L391.039 62.77L393.646 64.2401L394.25 65.54L394.849 66.04L394.622 66.11L395.24 66.04L393.686 63.98L391.125 58.2499L390.172 56.81L389.949 56.98L390.491 58.3701L393.206 61.81L394.746 64.43L396.87 66.53L397.908 67.05L397.252 66.94L397.142 66.4999L397.38 62.59L397.064 62.6299L397.472 62.79L397.902 64.46L397.86 62.9L398.636 60.28L398.894 56.66L400.118 52.53L401.797 48.9999L402.022 47.6L401.552 47.03L402.217 44.54L402.59 44.2599L402.654 42.82L403.262 41.6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M404.529 38.4901L404.541 33.64L404.394 33.2499L403.996 33.23L404.165 33.71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M401.314 52.59L399.956 52.2401L399.361 50.8L399.382 48.05L401.246 39.9901L401.406 37.47L401.897 36.83L401.704 36.35L401.982 35.67L400.959 34.83L400.826 34.15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M398.725 41.8L397.868 42.05L397.054 41.81L396.528 39.4999L396.794 37.8L396.458 36.82L396.988 35.35L397.568 31.1201L397.422 28.17L396.888 27.08L395.074 25.4901L394.024 25.21L393.511 25.31L393.904 25.52L393.467 25.66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M398.041 28.6L396.02 27.98L394.81 26.2599L393.332 18.32L392.722 17.68L392.905 17.2599L392.53 16.43L391.998 15.9901" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M394.44 25.7L392.353 25.36L390.878 24.59L390.79 23.81L390.165 22.92L389.814 18.57L390.03 17.03L389.842 12.9901" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path class="plant-e" d="M378.637 20.57L377.61 20.7401L377.16 20.46L378.495 19.03L377.922 19.3L378.013 15.96L379.456 10.58L379.892 10.31L379.498 9.23999L378.957 9.19L378.756 9.28998L379.108 9.69L378.046 10.62L377.867 11.63L378.581 14.83L379.26 15.56L379.089 15.84L379.771 17.72L380.491 17.6L381.052 16.48L382.206 11.93L382.159 7.84998L381.696 7.56L381.922 7.19L381.772 6.16998L382.318 6.14001L382.028 6.75L382.766 7.71002L382.316 10.99L382.41 10.04L384.039 8.23999L385.724 5.41998L386.443 3.04999L386.654 3.44L385.405 4.65002L384.859 5.84998L384.77 5.44L384.456 5.41998L384.956 5.59998L384.647 5.64001L384.677 6.12L385.349 6.72998L386.488 6.95001L387.282 6.85999L388.481 6L388.255 5.88L388.439 5.64001L388.031 5.54999L388.161 5.34003L385.581 4.09003L385.501 4.52002L385.862 4.62L385.663 4.69L386.163 5.39001L386.19 6.26001L387.035 7.21997L389.028 7.76001L390.419 7.07001L392.743 4.84998L394.534 2.27002L395.003 1L390.384 3.92999L386.513 8.82001L385.903 10.34L388.246 9.85999L390.209 9.97998" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M385.362 60.47L385.214 60.78L386.931 67.61L388.07 68.14L387.975 67.8701L388.395 67.78L388.145 67.47L388.499 66.7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M389.172 64.9L389.023 63.86L389.355 61.68L389.543 61.93L389.27 62.44L389.592 62.5099L389.903 62.33L389.485 62.1L390.109 61.96L390.744 62.54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M393.931 60.21L393.026 60.98L392.891 61.4901L393.78 70.44L393.549 78.6L393.766 81.4L394.123 81.44L393.765 81.34L393.312 80.53L393.648 78.7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M394.083 62.92L394.51 63.73L394.165 63.94L394.566 64.02L393.668 64.3L393.814 71.18L393.43 79.9999L393.658 86.04L394.05 86.79L393.679 86.27L393.775 85.18L393.314 83.79L393.048 80.36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M394.364 63.85L394.003 63.93L393.825 64.52L394.084 66.39L393.863 67.94L394.156 68.96L394.095 78.48L393.805 84.45L393.432 86.43L393.31 96.16L393.887 98.27L394.21 98.3701L394.758 95.47" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M396.574 66.2599L396.883 66.68L396.131 67.11L396.559 67.3799L395.907 71.19L395.817 78.52L396.434 88.98L396.592 119.61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M394.473 68.91L393.645 69.23L393.439 69.69L393.229 69.39L393.544 69.29L392.976 68.94L392.104 70.69L391.133 71.72L390.894 75.71L391.06 79.9L391.694 88.83L392.142 91.2599L392.312 97.9999L395.222 123.12L397.283 135.88L397.545 136.07L397.363 135.84L397.797 135.36L397.977 132.23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M389.172 76.29L387.924 71.2599L386.832 68.34L386.642 65.97L385.85 65.23L386.044 64.9L386.409 72.79L387.089 75.73L388.89 91.7401L389.601 102.57L391.589 120.06L391.97 126.42L392.879 130.97L394.187 141.82L394.923 142.55L395.687 140.92L395.214 138.43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M393.039 56.91L392.015 56.43L391.632 56.6201L391.53 57.19L390.912 56.97L391.253 57.67L391.163 59.79L391.357 59.66L391.206 59.28L391.064 59.45L392.299 57.29L392.065 57.43L392.658 58.08L392.787 59.35L392.367 60.71L392.619 61.3L391.7 63.85L391.958 70.86L391.602 75.57L392.113 86.2599L391.85 88.95L392.215 97.08L392.047 100.4L392.851 119.85L392.184 133.67L392.735 153.79L393.011 155.55L392.945 161.35L393.269 162.25L393.125 162.97L393.295 161.89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M394.44 136.85L393.573 141.67L393.397 148.01L393.716 154.37L394.292 157.86L394.89 159.59L395.378 169.28L395.164 172.12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M396.631 167.25L396.248 167.53L395.922 168.96L395.995 189.9L395.437 192.85L395.596 194.17L395.184 197.56L394.835 199.01L394.556 199.1L395.393 190.24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M397.743 184L397.382 185L396.666 190.89L396.024 204.56L396.323 211.81L396.138 214.58L395.753 215.38L395.941 215.96L396.248 206.81L396.404 205.31L396.763 205.37L396.496 205.49L396.573 208.96L396.316 210.28L396.585 212.55L396.399 225.11L395.498 232.8L395.227 232.52L395.542 230.95L395.558 227.38L396.224 225.23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M397.586 221.48L396.936 221.87L396.928 222.65L396.466 223.04L396.773 223.67L397.294 229.14L397.269 232.97L396.799 236.97L397.134 235.54L397.021 226.71L397.359 223.77L396.91 224.62L397.444 233.21L397.374 237.53L397.236 237.69L397.096 237.33L397.447 236.12L397.538 233.69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M409.975 245.31L408.378 245.67L407.722 246.13L407.087 246.72L406.817 247.83L405.936 247.99L405.414 247.23H405.074L405.336 247.34L404.707 247.68L404.877 247.88L403.982 248.52L404.024 248.78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M402.995 250.13L405.207 250.25L404.261 250.36L404.448 251.35L404.814 251.34H404.442L404.44 250.86L404.045 251.03L404.557 251.56L404.937 253.17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M404.151 257.55L405.176 257.34L404.831 257.35L405.226 257.21L405.297 256.82L404.161 253.33L404.866 251.87L405.075 245.75L404.622 244.82L405.409 239.38L406.571 234.16L407.16 227.99L409.97 217.85L411.716 206.33L412.797 203.26L412.848 202.19L414.906 196.71L417.217 194.16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M414.375 224.22L413.197 225.53L413.496 225.82L413.071 225.77L412.938 225.37L414.711 218.05L415.821 210.07L416.798 205.53L417.022 202.52L418.929 197.92L421.972 192.62L422.712 191.82L422.636 191.32L424.088 188.94L424.978 186.52L425.844 185.59L426.314 183.85L427.622 181.58L428.4 181.27L428.835 181.49L429.739 182.87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M422.296 217.64L421.638 217.86L421.413 217.56L422.74 213.17L426.151 206.89L428.431 201.35L429.635 199.47L430.391 197.12L431.437 195.85L431.728 194.94L432.656 194.01L433.478 194.1L434.262 194.71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M432.831 218.89L431.824 218.8L431.462 218.04L432.113 216.43L434.377 213.13L437.386 210.8L439.188 209.82L439.364 209.33L443.514 206.86L443.87 206.04L445.437 208.62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M443.188 219.04L441.916 220.46L441.917 220.72L442.42 220.32L447.045 215.08L449.271 213.7L449.714 212.89L450.277 212.67L450.079 212.57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M445.867 220.02L444.759 221.28L444.339 221.25L447.392 219.11L451.094 215.26L451.423 215.19L452.174 216.33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M446.938 221.23L444.705 222.42L447.332 221.46L448.152 220.45L451.213 219.41L453.3 217.96L455.024 217.81L455.831 218.46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M455.069 182.19L455.357 182.57L456.093 182.54L456.604 182.01L457.218 182.43L459.882 182.71L462.247 181.45L462.177 181.2L463.132 180.62L462.987 180.26L464.056 178.97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M464.795 182.84L462.892 183.89L463.842 183.65L465.679 182.47L468.826 178.5L469.33 176.68L468.815 176.58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M469.935 177.36L467.228 178.41L466.385 178.43L468.849 169.58L469.103 167.05L468.412 164.61L467.394 162.56L465.776 161.03L465.148 160.86L464.582 161.1L464.69 161.46L465.684 161.76L465.25 162.54L465.371 166.91L465.104 168.43L465.873 178.32L466.634 182.4L466.739 184.48L466.464 185.81L466.375 185.14L467.453 182.28L467.83 179.66L468.216 178.97L468.784 171.02L469.714 167.53L470.03 167.61L470.197 168.19L470.1 170L470.826 175.69L470.594 183.68L470.873 183.48L470.568 182.1L471.039 180.74L471.412 176.91L472.115 174.64L472.147 175.76L471.805 175.95L472.781 178.76L472.799 181.49L472.56 183.5L472.313 183.57L472.626 183.21L473.042 183.92L473.733 184.28L473.463 184.54L473.637 184.67L473.735 183.08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M500.865 246.67L500.304 246.63L500.851 246.22L503.035 240.61L504.596 233.57L507.746 222.79L509.284 219.7L509.602 218.29L512.913 212.41L513.763 209.08L514.365 203.58L515.812 197.57L517.969 191.46L518.564 190.54L520.255 181.24L521.287 177.34L522.076 176.44L521.712 176.06L521.649 175.07L522.086 172.64L522.344 167.58L522.039 166.96L522.491 165.87L522.309 165.12L522.772 163.25L523.748 161.13L523.677 160.52L524.059 160.37L523.805 160.34L523.452 158.18L523.699 157.19L523.423 156.24L523.782 155.83L522.981 152.76L523.643 150.14L523.434 149.36L523.759 148.83L524.048 143.57L524.58 141.09L524.584 135.64L525.001 133.27L524.65 131.58L524.914 130.77L524.701 130.18L524.868 128.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M520.042 155.03L519.366 153.3L519.616 151.96L519.256 150.49L520.485 144.8L520.597 142.89L519.463 135.63L518.414 134.23L518.482 133.21L517.783 130.51L517.106 128.58L516.491 127.77L515.835 125.34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M514.615 126.21L513.681 127.49L513.213 127.61L513.506 127.54L513.313 126.7L513.662 124.55L513.55 122.82L512.932 121.17L512.562 120.91L511.873 118.46L512.095 118.25L511.538 117.34L511.382 115.31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M512.74 126.01L511.972 126.48L512.226 126.43L512.179 125.72L510.798 122.81L509.648 118.51L509.866 118.12L509.479 117.69L508.45 113.95L507.389 111.69L506.474 111.12L506.484 110.58L506.019 110.33L506.253 109.85L505.891 105.66L505.278 103.99L504.752 103.44L504.949 103.35L504.568 103.31L504.39 102.33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M493.633 183.72L493.362 183.06L493.405 179.11L493.625 178.23L494.032 177.95L493.652 177.47L493.981 177.37L492.775 176.11L492.707 174.91L491.456 171.69L491.926 170.35L491.732 169.9H492.055L491.805 169.85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M492.383 182.18L492.163 181.89L492.492 181.35L492.259 180.65L492.832 174.37L491.741 170.77L491.816 169.91L491.443 169.47L491.503 168.38L490.411 163.5L489.119 160.89L487.728 155.49L485.774 152.38L484.023 148.26L481.522 143.67L480.919 143.09L479.021 137.41L471.402 122.65L469.653 118.17L466.465 113.24L464.932 108.39L465.149 107.79L463.403 104.56L462.092 102.91L460.133 98.89L457.064 94.7599L456.603 92.92L455.806 92.07L454.17 87.42L451.66 82.71L447.477 76.48L447.392 75.72L444.684 72.6L444.574 71.83L443.154 69.4999L442.062 68.04L439.122 65.21L437.838 63.1201L437.876 62.7401L436.75 61.6L435.717 59.47L434.335 57.61L432.074 52.96L431.489 52.3L430.399 49.08L429.719 48.55L429.707 47.59L426.816 40.98L426.697 39.36L426.276 38.34L426.606 37.89L425.845 36.7499L426.064 35.8701L425.142 34.69L424.153 32.16L423.64 31.8799L423.762 30.47L422.854 28.67L422.871 28.02L422.317 27.57L422.66 27.1201L422.527 26.86L423.976 26.6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M436.135 52.18L435.33 52.4999L434.661 52.02L434.563 51.54L434.807 51.45L433.709 49.09L433.764 48.2401L433.172 47.48L432.163 44.89L430.089 41.54L426.854 31.3L427.45 32.34L428.933 39.08L432.219 48.4999L432.441 50.21L435.898 58.7599L436.319 58.34L436.004 58.15L435.29 54.81L433.206 49.94L432.459 46.71L431.779 45.21L430.583 39.2401L430.19 38.21L429.539 38.2401L429.398 38.53L429.586 38.3701L429.807 38.71L430.641 43.3L431.927 46.16L432.8 50.6299L435.414 60.18L437.661 66.1201L438.731 67.15L439.265 66.98L439.022 66.85L439.274 66.21L436.877 59.69L433.356 46.48L433.138 44.64L433.09 45.03L433.633 45.64L433.631 46.89L433.959 47.2599L433.582 48.94L437.17 59.33L441.549 67.34L443.508 70.2599L445.533 72.2L447.861 73.4999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M528.605 214.99L528.524 213.82L528.22 213.51L528.648 212.08L528.764 208.33L529.51 205.88L531.158 203.11" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M530.418 216.99L529.739 217.54L530.27 216.06L530.397 213.22L531.889 208.97L532.008 207.25L532.614 206.18L532.644 203.73L533.303 200.67L537.292 187.26L540.949 179.37L544.201 173.33L545.645 169.17L547.047 166.75L550.653 158.88L552.316 156.54L553.503 153.71L555.311 151.46L556.226 149.34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M550.774 184.97L550.228 184.99L549.621 184.2L549.964 180.01L550.653 178.2L550.569 177.25L551.852 170.35L554.089 162.87L561.035 145.94L563.228 141.5L564.748 139.54L564.712 139.18L566.416 137.68L566.284 137.4L567.414 136.89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M558.274 182.79L557.914 180.34L558.128 177.55L559.59 171.12L560.532 168.35L563.068 162.75L568.328 154.3L571.546 148.13L571.712 150.62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M549.167 252.8L548.733 253.65L549.427 252.87L550.142 251.07L550.882 247.02L551.524 237.88L553.518 224.1L555.975 213.09L560.502 195.97L569.189 171.33L576.447 152.24L579.128 144.15L580.287 141.67L581.305 138.05L582.73 134.89L584.278 130.11L584.93 129.26L586.063 125.05L588.063 120.87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M562.292 257.7L561.412 260.58L560.189 262.86L561.602 258.01L562.318 253.28L565.151 224.19L567.599 204.76L568.134 201L570.481 190.39L574.013 177.22L577.07 168.82L581.739 157.99L584.961 152.48L587.985 146.15L591.095 137.23L593.027 129.91L594.76 125.85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M570.238 236.98L570.188 235.99L569.754 235.91L569.561 227.09L570.557 211.24L572.484 198.95L574.739 190.34L579.564 178.34L583.462 170.84L584.478 168.3L586.121 165.71L584.82 169.66L581.012 186.23L574.391 206.94L570.635 224.33L569.375 234.85L568.556 247.64L568.529 249.86L568.715 250.98L569.065 250.73L570.055 247.79L572.265 228.51L573.756 219.01L575.19 210.95L578.201 198.03L581.888 185.24L585.144 176.35L587.301 170.91L591.81 162.63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M577.629 246.81L581.021 230.07L589.371 193.5L595.646 172.33L598.976 164.86L603.583 157.06L605.657 154.75L607.164 153.86L607.726 153.9L607.949 154.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M587.861 247.45L587.011 248.39L587.032 248.77L586.496 249.06L586.336 248.72L587.227 247.97L588.22 246.06L589.714 235.79L595.497 204.33L597.414 196.27L598.753 191.16L601.994 181.68L604.474 175.83L606.774 171.37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M598.987 232.46L598.539 232.71L598.15 232.35L598.46 229.94L599.841 224.93L607.067 202.93L609.008 198.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+      <path d="M606.712 221.57L607.783 217.43L608.458 216.61L608.516 215.69L608.148 217.13L607.878 217.25L608.157 217.4L607.928 218.08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+    </svg>
+  </header>
+  <details class="section bio-section" open>
+    <summary>
+      <h2 id="bio">Bio</h2>
+      <a class="contact-jump" href="#contact"><img class="contact-thumb" src="images/contact-card.png" alt="" /><span class="contact-label">Contact</span></a>
+    </summary>
+    <p>I’ve really enjoyed working as an academic thus far, and as of November 2025 I’m taking a break and spending the majority of my time exploring other things. If you’re curious about what I’m up to (or have an incredible opportunity to offer me, or just want to say hi) please do email me.</p>
+    <p>Prior to my resignation, I was a Staff Research Scientist at Google and an Associate Director of the <a href="http://www.initc3.org/">Initiative for Cryptocurrencies and Contracts (IC3)</a>, where I am still a faculty member. I am also still a Professor in Cryptography and Security at University College London (UCL), where I am affiliated with the <a href="http://sec.cs.ucl.ac.uk/">Information Security Group</a> in the <a href="http://www.cs.ucl.ac.uk">Computer Science</a> department.</p>
+  </details>
+  <details class="section research-section" open>
+    <summary>
+      <h2 id="research">Research</h2>
+    </summary>
+    <p>My background is in cryptography, but I have quite broad research interests 
+    these days. You can find some themes below, and a full list of papers on my <a href="https://scholar.google.com/citations?user=GzV9aJkAAAAJ&hl=en">Google Scholar page</a>.</p>
+    <section class="line" id="help-seeking" style="--line: #3d9970">
+      <h3>Online help seeking</h3>
+      <p>I'm interested in understanding how and why people seek help online, and what kind of advice they receive when they do. This work has looked primarily at help seeking on Reddit for digital privacy, safety, and security thus far, but is expanding to look at advice from large language models (LLMs) and other help seeking topics.</p>
+      <div class="papers">
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">NeurIPS 2026</p>
+            <p class="paper-title"><a href="https://arxiv.org/abs/2606.24819">HelpBench: Assessing the Ability of LLMs to Provide Privacy, Safety, and Security Advice</a></p>
+            <p class="paper-authors">S. Meiklejohn, S. Consolvo, P. G. Kelley, T. Matthews, S. T. Peddinti, R. Shelby, L. Simicich, K. Thomas</p>
+            <img class="paper-page" src="images/papers/helpbench.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">CHI 2026</p>
+            <p class="paper-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3772318.3790556">“It Didn’t Feel Right but I Needed a Job so Desperately”: Understanding People’s Emotions and Help Needs During Scams</a></p>
+            <p class="paper-authors">J. Chanenson, T. Matthews, S. Consolvo, P. G. Kelley, J. McClearn, S. Meiklejohn, A. Roy, R. Shelby, K. Thomas, A. Hassoun</p>
+            <img class="paper-page" src="images/papers/scams.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page has-warning">
+            <p class="paper-ticker"><span><span>Content warning: difficult subject matter</span><span aria-hidden="true">Content warning: difficult subject matter</span></span></p>
+            <p class="paper-venue">USENIX Security 2024</p>
+            <p class="paper-title"><a href="https://arxiv.org/abs/2406.12161">Understanding Help-Seeking and Help-Giving on Social Media for Image-Based Sexual Abuse</a></p>
+            <p class="paper-authors">M. Wei, S. Consolvo, P. G. Kelley, T. Kohno, T. Matthews, S. Meiklejohn, F. Roesner, R. Shelby, K. Thomas, R. Umbach</p>
+            <img class="paper-page" src="images/papers/ibsa.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+      </div>
+      <details class="all-papers">
+        <summary><span class="show">Show all…</span><span class="hide">Hide papers</span></summary>
+        <ul>
+            <li><a href="https://arxiv.org/abs/2601.11398">Understanding Help Seeking for Digital Privacy, Safety, and Security on Reddit</a><span class="all-papers-authors">Kurt Thomas, Sai Teja Peddinti, Sarah Meiklejohn, Tara Matthews, Amelia Hassoun, Animesh Srivastava, Jessica McClearn, Patrick Gage Kelley, Sunny Consolvo, and Nina Taft</span><span class="all-papers-venue">Privacy Enhancing Technologies Symposium, 2027</span></li>
+          <li><a href="https://arxiv.org/abs/2606.24819">HelpBench: Assessing the Ability of LLMs to Provide Privacy, Safety, and Security Advice</a><span class="all-papers-authors">Sarah Meiklejohn, Sunny Consolvo, Patrick Gage Kelley, Tara Matthews, Sai Teja Peddinti, Renee Shelby, Lenin Simicich, and Kurt Thomas</span><span class="all-papers-venue">Annual Conference on Neural Information Processing Systems, 2026</span></li>
+          <li><a href="https://dl.acm.org/doi/full/10.1145/3772318.3790556">“It didn’t feel right but I needed a job so desperately”: Understanding People’s Emotions and Help Needs During Scams</a><span class="all-papers-authors">Jake Chanenson, Tara Matthews, Sunny Consolvo, Patrick Gage Kelley, Jessica McClearn, Sarah Meiklejohn, Abhishek Roy, Renee Shelby, Kurt Thomas, and Amelia Hassoun</span><span class="all-papers-venue">The CHI Conference on Human Factors in Computing Systems, 2026</span></li>
+          <li><a href="https://arxiv.org/abs/2406.12161">Understanding Help-Seeking and Help-Giving on Social Media for Image-Based Sexual Abuse</a><span class="all-papers-authors">Miranda Wei, Sunny Consolvo, Patrick Gage Kelley, Tadayoshi Kohno, Tara Matthews, Sarah Meiklejohn, Franziska Roesner, Renee Shelby, Kurt Thomas, and Rebecca Umbach</span><span class="all-papers-venue">USENIX Security Symposium, 2024</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="line" id="zero-knowledge" style="--line: #005c8a">
+      <h3>Zero-knowledge proofs</h3>
+      <p>I remember the fascination I felt when first learning about zero knowledge, and still carry this with me today; it is my favorite cryptographic primitive (what's yours?). I was really pleased to be invited to give a talk about zero-knowledge proofs at <a href="https://eurocrypt.iacr.org/2021/program.php">Eurocrypt 2021</a> (a recording of a similar talk is available <a href="https://www.youtube.com/watch?v=HO97kVMI3SE">here</a>).</p>
+      <div class="papers">
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">CCS 2025</p>
+            <p class="paper-title"><a href="https://eprint.iacr.org/2025/053">Founding Zero-Knowledge Proofs of Training on Optimum Vicinity</a></p>
+            <p class="paper-authors">G. Tan, A. Gascón, S. Meiklejohn, M. Raykova, X. Wang, N. Luo</p>
+            <img class="paper-page" src="images/papers/founding.png" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">CCS 2019</p>
+            <p class="paper-title"><a href="https://eprint.iacr.org/2019/099">Sonic: Zero-Knowledge SNARKs from Linear-Size Universal and Updatable Structured Reference Strings</a></p>
+            <p class="paper-authors">M. Maller, S. Bowe, M. Kohlweiss, S. Meiklejohn</p>
+            <img class="paper-page" src="images/papers/sonic.png" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">USENIX Security 2010</p>
+            <p class="paper-title"><a href="https://eprint.iacr.org/2012/226">ZKPDL: A Language-Based System for Efficient Zero-Knowledge Proofs and Electronic Cash</a></p>
+            <p class="paper-authors">S. Meiklejohn, C. C. Erway, A. Küpçü, T. Hinkle, A. Lysyanskaya</p>
+            <img class="paper-page" src="images/papers/zkpdl.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+      </div>
+      <details class="all-papers">
+        <summary><span class="show">Show all…</span><span class="hide">Hide papers</span></summary>
+        <ul>
+            <li><a href="https://arxiv.org/abs/2606.25004">Certification of Machine Learning Models via Directional Sharpness</a><span class="all-papers-authors">Gefei Tan, Adrià Gascón, Sarah Meiklejohn, and Mariana Raykova</span><span class="all-papers-venue">USENIX Security Symposium, 2026</span></li>
+          <li><a href="https://eprint.iacr.org/2025/2113">Single-Server Private Outsourcing of zk-SNARKs</a><span class="all-papers-authors">Kasra Abbaszadeh, Hossein Hafezi, Jonathan Katz, and Sarah Meiklejohn</span><span class="all-papers-venue">IEEE Symposium on Security and Privacy, 2026</span></li>
+          <li><a href="https://eprint.iacr.org/2025/053">Founding Zero-Knowledge Proofs of Training on Optimum Vicinity</a><span class="all-papers-authors">Gefei Tan, Adrià Gascón, Sarah Meiklejohn, Mariana Raykova, Xiao Wang, and Ning Luo</span><span class="all-papers-venue">ACM Conference on Computer and Communications Security, 2025</span></li>
+          <li><a href="https://eprint.iacr.org/2022/1461">ACORN: Input Validation for Secure Aggregation</a><span class="all-papers-authors">James Bell, Adrià Gascón, Tancrède Lepoint, Baiyu Li, Sarah Meiklejohn, Mariana Raykova, and Cathie Yun</span><span class="all-papers-venue">USENIX Security Symposium, 2023</span></li>
+          <li><a href="https://eprint.iacr.org/2019/099">Sonic: Zero-Knowledge SNARKs from Linear-Size Universal and Updatable Structured Reference Strings</a><span class="all-papers-authors">Mary Maller, Sean Bowe, Markulf Kohlweiss, and Sarah Meiklejohn</span><span class="all-papers-venue">ACM Conference on Computer and Communications Security, 2019</span></li>
+          <li><a href="https://eprint.iacr.org/2018/280">Updatable and Universal Common Reference Strings with Applications to zk-SNARKs</a><span class="all-papers-authors">Jens Groth, Markulf Kohlweiss, Mary Maller, Sarah Meiklejohn, and Ian Miers </span><span class="all-papers-venue">Crypto, 2018</span></li>
+          <li><a href="https://eprint.iacr.org/2012/506">Succinct Malleable NIZKs and an Application to Compact Shuffles</a><span class="all-papers-authors">Melissa Chase, Markulf Kohlweiss, Anna Lysyanskaya, and Sarah Meiklejohn</span><span class="all-papers-venue">Theory of Cryptography Conference, 2013</span></li>
+          <li><a href="https://eprint.iacr.org/2012/012">Malleable Proof Systems and Applications</a><span class="all-papers-authors">Melissa Chase, Markulf Kohlweiss, Anna Lysyanskaya, and Sarah Meiklejohn</span><span class="all-papers-venue">Eurocrypt, 2012</span></li>
+          <li><a href="https://eprint.iacr.org/2012/226">ZKPDL: A Language-Based System for Efficient Zero-Knowledge Proofs and Electronic Cash</a><span class="all-papers-authors">Sarah Meiklejohn, C. Chris Erway, Alptekin Küpçü, Theodora Hinkle, and Anna Lysyanskaya</span><span class="all-papers-venue">USENIX Security Symposium, 2010</span></li>
+        </ul>
+      </details>
+    </section>
+    
+    <section class="line" id="verifiability" style="--line: #229cb4">
+        <h3>Verifiability and transparency</h3>
+        <p>Verifiability enables participants in a system to check for themselves that it is functioning as intended. My research has looked at different data structures and ecosystems (like <a href="https://certificate.transparency.dev/">Certificate Transparency</a>) that make this possible.</p>
+        <div class="papers">
+            <div class="paper-item">
+                <div class="paper has-page">
+                    <p class="paper-venue">ICML 2025</p>
+                    <p class="paper-title"><a href="https://arxiv.org/abs/2505.22778">Machine Learning Models Have a Supply Chain Problem</a></p>
+                    <p class="paper-authors">S. Meiklejohn, H. Blauzvern, M. Maruseac, S. Schrock, L. Simon, I. Shumailov</p>
+                    <img class="paper-page" src="images/papers/supply-chain.png" alt="" loading="lazy" />
+                </div>
+            </div>
+            <div class="paper-item">
+                <div class="paper has-page has-award">            
+                <p class="paper-ticker is-award"><span><span>Honorable Mention award</span><span aria-hidden="true">Honorable Mention award</span></span></p>
+                    <p class="paper-venue">DIS 2021</p>
+                    <p class="paper-title"><a href="https://smeiklej.com/files/dis21.pdf">Problematising Transparency Through LARP and Deliberation</a></p>
+                    <p class="paper-authors">K. Pothong, L. Pschetz, R. Catlow, S. Meiklejohn</p>
+                    <img class="paper-page" src="images/papers/larp.png" alt="" loading="lazy" />
+                </div>
+            </div>
+            <div class="paper-item">
+                <div class="paper has-page">
+                    <p class="paper-venue">CCS 2016</p>
+                    <p class="paper-title"><a href="https://eprint.iacr.org/2016/915">Transparency Overlays and Applications</a></p>
+                    <p class="paper-authors">M. Chase, S. Meiklejohn</p>
+                    <img class="paper-page" src="images/papers/transparency.png" alt="" loading="lazy" />
+                </div>
+            </div>
+        </div>
+        <details class="all-papers">
+            <summary><span class="show">Show all…</span><span class="hide">Hide papers</span></summary>
+            <ul>
+            <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2026-f1465-paper.pdf">SoK: Cryptographic Authenticated Dictionaries</a><span class="all-papers-authors">Harjasleen Malvai, Francesca Falzon, Andrew Zitek-Estrada, Sarah Meiklejohn, and Joseph Bonneau</span><span class="all-papers-venue">Network and Distributed System Security Symposium, 2026</span></li>
+            <li><a href="https://arxiv.org/abs/2505.22778">Machine Learning Models Have a Supply Chain Problem</a><span class="all-papers-authors">Sarah Meiklejohn, Hayden Blauzvern, Mihai Maruseac, Spencer Schrock, Laurent Simon, and Ilia Shumailov</span><span class="all-papers-venue">International Conference on Machine Learning, 2025</span></li>
+            <li><a href="https://eprint.iacr.org/2022/949">One Server for the Price of Two: Simple and Fast Single-Server Private Information Retrieval</a><span class="all-papers-authors">Alexandra Henzinger, Matthew M. Hong, Henry Corrigan-Gibbs, Sarah Meiklejohn, and Vinod Vaikuntanathan</span><span class="all-papers-venue">USENIX Security Symposium, 2023</span></li>
+            <li><a href="https://arxiv.org/abs/2203.01661">SoK: SCT Auditing in Certificate Transparency</a><span class="all-papers-authors">Sarah Meiklejohn, Joe DeBlasio, Devon O'Brien, Chris Thompson, Kevin Yeo, and Emily Stark</span><span class="all-papers-venue">Privacy Enhancing Technologies Symposium, 2022</span></li>
+            <li><a href="https://smeiklej.com/files/dis21.pdf">Problematising Transparency Through LARP and Deliberation</a><span class="all-papers-authors">Kruakae Pothong, Larissa Pschetz, Ruth Catlow, and Sarah Meiklejohn</span><span class="all-papers-venue">Designing Interactive Systems, 2021</span></li>
+            <li><a href="https://arxiv.org/abs/1712.08427">Contour: A Practical System for Binary Transparency</a><span class="all-papers-authors">Mustafa Al-Bassam and Sarah Meiklejohn</span><span class="all-papers-venue">International Workshop on Cryptocurrencies and Blockchain Technology, 2018</span></li>
+            <li><a href="https://eprint.iacr.org/2016/915">Transparency Overlays and Applications</a><span class="all-papers-authors">Melissa Chase and Sarah Meiklejohn</span><span class="all-papers-venue">ACM Conference on Computer and Communications Security, 2016</span></li>
+            </ul>
+        </details>
+    </section>
+
+    <section class="line" id="cryptocurrencies" style="--line: #8e44ad">
+      <h3>Cryptocurrencies</h3>
+      <p>I started researching Bitcoin for fun and to get better at coding, and ended up researching cryptocurrencies for ten years. My best-known work performed de-anonymization attacks on Bitcoin; it was written up in Andy Greenberg's fantastic book <a href="https://www.penguinrandomhouse.com/books/690603/tracers-in-the-dark-by-andy-greenberg">Tracers in the Dark</a>, an excerpt of which appeared in <a href="https://www.wired.com/story/27-year-old-codebreaker-busted-myth-bitcoins-anonymity/">Wired</a>.</p>
+      <div class="papers">
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">USENIX Security 2019</p>
+            <p class="paper-title"><a href="https://arxiv.org/abs/2205.13882">How to Peel a Million: Validating and Expanding Bitcoin Clusters</a></p>
+            <p class="paper-authors">G. Kappos, H. Yousaf, R. Stütz, S. Rollet, B. Haslhofer, S. Meiklejohn</p>
+            <img class="paper-page" src="images/papers/peel.png" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page">
+            <p class="paper-venue">USENIX Security 2018</p>
+            <p class="paper-title"><a href="https://arxiv.org/abs/1805.03180">An Empirical Analysis of Anonymity in Zcash</a></p>
+            <p class="paper-authors">G. Kappos, H. Yousaf, M. Maller, S. Meiklejohn</p>
+            <img class="paper-page" src="images/papers/zcash.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="paper-item">
+          <div class="paper has-page has-award">
+            <p class="paper-ticker is-award"><span><span>Test of Time award</span><span aria-hidden="true">Test of Time award</span></span></p>
+            <p class="paper-venue">IMC 2013</p>
+            <p class="paper-title"><a href="https://dl.acm.org/doi/pdf/10.1145/2504730.2504747">A Fistful of Bitcoins: Characterizing Payments Among Men with No Names</a></p>
+            <p class="paper-authors">S. Meiklejohn, M. Pomarole, G. Jordan, K. Levchenko, D. McCoy, G. M. Voelker, S. Savage</p>
+            <img class="paper-page" src="images/papers/fistful.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+      </div>
+      <details class="all-papers">
+        <summary><span class="show">Show all…</span><span class="hide">Hide papers</span></summary>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2405.09757">Give and Take: An End-to-End Investigation of Giveaway Scam Conversion Rates</a><span class="all-papers-authors">Enze Liu, George Kappos, Eric Mugnier, Luca Invernizzi, Stefan Savage, David Tao, Kurt Thomas, Geoffrey M. Voelker, and Sarah Meiklejohn</span><span class="all-papers-venue">Internet Measurement Conference, 2024</span></li>
+          <li><a href="https://arxiv.org/abs/2105.04380">Forsage: Anatomy of a Smart-Contract Pyramid Scheme</a><span class="all-papers-authors">Tyler Kell, Haaroon Yousaf, Sarah Allen, Sarah Meiklejohn, and Ari Juels</span><span class="all-papers-venue">Financial Cryptography and Data Security, 2023</span></li>
+          <li><a href="https://arxiv.org/abs/2205.13882">How to Peel a Million: Validating and Expanding Bitcoin Clusters</a><span class="all-papers-authors">George Kappos, Haaroon Yousaf, Rainer Stütz, Sofia Rollet, Bernhard Haslhofer, and Sarah Meiklejohn</span><span class="all-papers-venue">USENIX Security Symposium, 2022</span></li>
+          <li><a href="https://arxiv.org/abs/2003.12470">An Empirical Analysis of Privacy in the Lightning Network</a><span class="all-papers-authors">George Kappos, Haaroon Yousaf, Ania Piotrowska, Sanket Kanjalkar, Sergi Delgado-Segura, Andrew Miller, and Sarah Meiklejohn</span><span class="all-papers-venue">Financial Cryptography and Data Security, 2021</span></li>
+          <li><a href="https://eprint.iacr.org/2018/990">Quisquis: A New Design for Anonymous Cryptocurrencies</a><span class="all-papers-authors">Prastudy Fauzi, Sarah Meiklejohn, Rebekah Mercer, and Claudio Orlandi</span><span class="all-papers-venue">Asiacrypt, 2019</span></li>
+          <li><a href="https://arxiv.org/abs/1711.03936">SoK: Consensus in the Age of Blockchains</a><span class="all-papers-authors">Shehar Bano, Alberto Sonnino, Mustafa Al-Bassam, Sarah Azouvi, Patrick McCorry, Sarah Meiklejohn, and George Danezis</span><span class="all-papers-venue">Advances in Financial Technologies, 2019</span></li>
+          <li><a href="https://eprint.iacr.org/2018/582">Pisa: Arbitration Outsourcing for State Channels</a><span class="all-papers-authors">Patrick McCorry, Surya Bakshi, Iddo Bentov, Andrew Miller, and Sarah Meiklejohn</span><span class="all-papers-venue">Advances in Financial Technologies, 2019</span></li>
+          <li><a href="https://www.usenix.org/system/files/sec19-yousaf_0.pdf">Tracing Transactions Across Cryptocurrency Ledgers</a><span class="all-papers-authors">Haaroon Yousaf, George Kappos, and Sarah Meiklejohn</span><span class="all-papers-venue">USENIX Security Symposium, 2019</span></li>
+          <li><a href="https://smeiklej.com/files/fc19full.pdf">Why is a Ravencoin Like a TokenDesk? An Exploration of Code Diversity in the Cryptocurrency Landscape</a><span class="all-papers-authors">Pierre Reibel, Haaroon Yousaf, and Sarah Meiklejohn</span><span class="all-papers-venue">Financial Cryptography and Data Security, 2019</span></li>
+          <li><a href="https://arxiv.org/abs/1805.03180">An Empirical Analysis of Anonymity in Zcash</a><span class="all-papers-authors">George Kappos, Haaroon Yousaf, Mary Maller, and Sarah Meiklejohn</span><span class="all-papers-venue">USENIX Security Symposium, 2018</span></li>
+          <li><a href="https://eprint.iacr.org/2017/881">Möbius: Trustless Tumbling for Transaction Privacy</a><span class="all-papers-authors">Sarah Meiklejohn and Rebekah Mercer</span><span class="all-papers-venue">Privacy Enhancing Technologies, 2018</span></li>
+          <li><a href="https://fc18.ifca.ai/bitcoin/papers/bitcoin18-final13.pdf">Egalitarian Society or Benevolent Dictatorship? The State of Cryptocurrency Governance</a><span class="all-papers-authors">Sarah Azouvi, Mary Maller, and Sarah Meiklejohn</span><span class="all-papers-venue">The Fifth Workshop on Bitcoin and Blockchain Research, 2018</span></li>
+          <li><a href="https://eprint.iacr.org/2018/581">Smart Contracts for Bribing Miners</a><span class="all-papers-authors">Patrick McCorry, Alexander Hicks, and Sarah Meiklejohn</span><span class="all-papers-venue">The Fifth Workshop on Bitcoin and Blockchain Research, 2018</span></li>
+          <li><a href="https://arxiv.org/abs/1505.06895">Centrally Banked Cryptocurrencies</a><span class="all-papers-authors">George Danezis and Sarah Meiklejohn</span><span class="all-papers-venue">Network and Distributed System Security Symposium, 2016</span></li>
+          <li><a href="https://www.ndss-symposium.org/wp-content/uploads/2017/09/09_5.pdf">Botcoin: Monetizing Stolen Cycles</a><span class="all-papers-authors">Danny Yuxing Huang, Hitesh Dharmdasani, Sarah Meiklejohn, Vacha Dave, Chris Grier, Damon McCoy, Stefan Savage, Nicholas Weaver, Alex C. Snoeren, and Kirill Levchenko</span><span class="all-papers-venue">Network and Distributed System Security Symposium, 2014</span></li>
+          <li><a href="https://smeiklej.com/files/imc13.pdf">A Fistful of Bitcoins: Characterizing Payments Among Men with No Names</a><span class="all-papers-authors">Sarah Meiklejohn, Marjori Pomarole, Grant Jordan, Kirill Levchenko, Damon McCoy, Geoffrey M. Voelker, and Stefan Savage</span><span class="all-papers-venue">Internet Measurement Conference, 2013</span></li>
+        </ul>
+      </details>
+    </section>
+  </details>
+  <details class="section shelf-section" open>
+    <summary>
+      <h2 id="elsewhere">Elsewhere</h2>
+    </summary>
+    <div class="elsewhere">
+      <button type="button" class="elsewhere-nav prev" aria-label="Previous"></button>
+      <div class="elsewhere-slides">
+        <figure class="elsewhere-item" style="--line: #005c8a">
+          <a class="elsewhere-shot" href="https://smeiklej.itch.io/a-year-goes-by"><img src="images/elsewhere/a-year-goes-by.jpg" alt="A Year Goes By title screen" /></a>
+          <figcaption>
+            <p class="thing-title"><a href="https://smeiklej.itch.io/a-year-goes-by">A Year Goes By</a></p>
+            <p class="thing-about">Game</p>
+          </figcaption>
+        </figure>
+        <figure class="elsewhere-item" style="--line: #8e44ad" hidden>
+          <a class="elsewhere-shot" href="https://radarxyz.substack.com/i/176430422/digital-love-analog-wisdom"><img src="images/elsewhere/lurkers-lessons.png" alt="Two days of a Google calendar; one day has meetings and one has an all-day event called 'To the girl I met at Säule'" /></a>
+          <figcaption>
+            <p class="thing-title"><a href="https://radarxyz.substack.com/i/176430422/digital-love-analog-wisdom">Lurker's Lessons in Love</a></p>
+            <p class="thing-about">Google calendar</p>
+          </figcaption>
+        </figure>
+      </div>
+      <button type="button" class="elsewhere-nav next" aria-label="Next"></button>
+    </div>
+  </details>
+  <details class="section people-section" open>
+    <summary>
+      <h2 id="people">People</h2>
+    </summary>
+    <p>I am fortunate to have advised the following people as PhD students and postdocs:</p>
+    <ul class="people">
+      <li><a href="https://www.mariascrs.com/">Maria Corte-Real Santos</a></li>
+      <li><a href="https://georgekap.github.io/">George Kappos</a></li>
+      <li><a href="https://www.haaroonyousaf.com/">Haaroon Yousaf</a></li>
+      <li><a href="https://sazouvi.com/">Sarah Azouvi</a></li>
+      <li><a href="https://elizabeth-crites.github.io/">Elizabeth Crites</a></li>
+      <li><a href="https://musalbas.com/">Mustafa Al-Bassam</a></li>
+      <li>Kruakae Pothong</li>
+      <li><a href="https://www.marymaller.com/">Mary Maller</a></li>
+      <li><a href="https://srgi.me/">Sergi Delgado Segura</a></li>
+      <li>Shehar Bano</li>
+      <li><a href="https://stonecoldpat.github.io/">Patrick McCorry</a></li>
+    </ul>
+    <p>I'm also grateful to my other wonderful collaborators :).</p>
+    <p class="note">Because I am not working full-time at UCL, I am not taking on any postdocs, PhD students, or interns for now, and won’t respond to emails asking for such a position. Thanks for understanding!</p>
+  </details>
+  <details class="section contact-section" open>
+    <summary>
+      <h2 id="contact">Contact</h2>
+    </summary>
+    <div class="card-slot">
+      <div class="card">
+        <img class="card-photo" src="images/sarah.jpg" alt="Sarah Meiklejohn" />
+        <p class="card-name">Sarah Meiklejohn</p>
+        <p class="card-title">Professor in Cryptography and Security</p>
+        <p class="card-address">Department of Computer Science<br />
+          University College London<br />
+          Gower Street<br />
+          London WC1E 6BT</p>
+        <p class="card-email">s.meiklejohn [at] ucl [dot] ac [dot] uk <button type="button" class="copy-email">Copy email</button></p>
+      </div>
+    </div>
+  </details>
+  <p class="credit credit-site">Web design by <a href="https://bellkiosk.website">Bell Kiosk</a> (Elliott Cost)</p>
 </body>
 </html>
